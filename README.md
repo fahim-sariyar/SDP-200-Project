@@ -1,51 +1,20 @@
-📌 Project Title
+<div align="center">
+<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+</div>
 
-Emotional Diary – A Secure Desktop Diary Application
+# Run and deploy your AI Studio app
 
-🎯 Project Description
+This contains everything you need to run your app locally.
 
-This project is a Python Tkinter–based desktop application that allows users to securely register, log in, and maintain a personal emotional diary. Each user can write, save, edit, and delete diary notes with dates, titles, and emojis. User data is protected using password hashing, and all diary entries are stored locally in JSON format.
+View your app in AI Studio: https://ai.studio/apps/temp/1
 
-🛠️ Technology Used
+## Run Locally
 
-Programming Language: Python
+**Prerequisites:**  Node.js
 
-GUI Framework: Tkinter
 
-Data Storage: JSON files
-
-Security: SHA-256 password hashing
-
-OS: Windows / Linux / macOS (Offline)
-
-🔑 Key Features
-
-User Sign Up & Sign In system
-
-Secure password storage (hashed)
-
-Personal diary for each user
-
-Save, load, delete diary notes
-
-Emoji-supported emotional writing
-
-Light/Dark theme toggle
-
-Account delete & logout system
-
-🧩 Project Type
-
-✅ Desktop Application
-✅ Offline Software
-✅ Individual / Academic Project
-
-🏫 Perfect For
-
-CSE / IT / Software Engineering project
-
-Python GUI project
-
-Mini project / Semester project
-
-Mental health / journaling concept
+1. Install dependencies:
+   `npm install`
+2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
+3. Run the app:
+   `npm run dev`
